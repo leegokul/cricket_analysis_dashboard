@@ -188,8 +188,7 @@ Cricket-Performance-Analytics-Dashboard/
 
 **Matta Prashanth Reddy**
 
-* GitHub: https://github.com/mattapr
-* LinkedIn: https://www.linkedin.com/in/prashanth-reddy-matta-771971324
+* GitHub: https://github.com/leegokul
 
 ---
 
