@@ -45,6 +45,9 @@ The dashboard is built using three structured cricket datasets that capture play
 * Fours vs Sixes Comparison
 * Batting Performance Summary
 
+<img width="302" height="210" alt="image" src="https://github.com/user-attachments/assets/b1184398-a022-4919-af50-81895ccde39b" />
+
+
 ---
 
 ### 📄 Dashboard 2 – Bowling Performance
@@ -59,6 +62,8 @@ The dashboard is built using three structured cricket datasets that capture play
 * Wickets by Match Type
 * Wickets by Opposition
 * Economy Trend
+
+<img width="338" height="209" alt="image" src="https://github.com/user-attachments/assets/31cc82e0-f97f-4f89-8aa6-0a667323f088" />
 
 ---
 
@@ -78,6 +83,8 @@ The dashboard is built using three structured cricket datasets that capture play
 * Batting Performance Charts
 * Bowling Performance Charts
 * Performance Summary Table
+
+<img width="317" height="198" alt="image" src="https://github.com/user-attachments/assets/5de72299-75b7-4935-b549-ad00217f0fa7" />
 
 ---
 
